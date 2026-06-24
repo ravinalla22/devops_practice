@@ -1,1 +1,4 @@
-# devops_practiceLearning Git step by step
+
+# devops_practice
+
+Learning Git step by step
